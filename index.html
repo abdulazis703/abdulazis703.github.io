@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdul Azis — Portfolio</title>
+  <meta name="description" content="Mahasiswa Sistem Informasi | Project Manager IT | UI/UX & Data Enthusiast" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+  ============================================================ -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <div class="loader__logo">AA</div>
+      <div class="loader__bar"><div class="loader__fill"></div></div>
+      <p class="loader__text">Loading Experience...</p>
+    </div>
+  </div>
+
+  <div id="waterfall-curtain" class="waterfall-container" aria-hidden="true">
+    <div class="waterfall-bar bar-1"></div>
+    <div class="waterfall-bar bar-2"></div>
+    <div class="waterfall-bar bar-3"></div>
+    <div class="waterfall-bar bar-4"></div>
+    <div class="waterfall-bar bar-5"></div>
+  </div>
+
+  <!-- ============================================================
+       CUSTOM CURSOR
+  ============================================================ -->
+  <div id="nextgen-cursor" class="ng-cursor-container" aria-hidden="true">
+    <div class="ng-cursor-spotlight"></div>
+    
+    <div class="ng-cursor-outer">
+      <div class="ng-cursor-plasma"></div>
+      <div class="ng-cursor-blur-core"></div>
+    </div>
+    
+    <div class="ng-cursor-inner"></div>
+    
+    <div class="ng-cursor-label"><span class="ng-cursor-label-text"></span></div>
+    
+    <canvas id="ng-cursor-particle-canvas" class="ng-cursor-canvas"></canvas>
+  </div>
+
+  <!-- ============================================================
+       AMBIENT BLOBS
+  ============================================================ -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__blob ambient__blob--1"></div>
+    <div class="ambient__blob ambient__blob--2"></div>
+    <div class="ambient__blob ambient__blob--3"></div>
+  </div>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header id="navbar" class="navbar">
+    <nav class="navbar__inner container" aria-label="Primary Navigation">
+      <a href="#hero" class="navbar__logo" aria-label="Home">AA</a>
+      <ul class="navbar__links" role="list">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#timeline" class="nav-link" data-section="timeline">Experience</a></li>
+        <li><a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Credentials</a></li>
+        <li><a href="#testimonials" class="nav-link" data-section="testimonials">Feedback</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="navbar__actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+          <span class="theme-toggle__icon theme-toggle__icon--moon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span class="theme-toggle__icon theme-toggle__icon--sun">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          </span>
+        </button>
+        <button id="menu-toggle" class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <ul class="mobile-menu__links" role="list">
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#timeline" class="mobile-link">Experience</a></li>
+      <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+      <li><a href="#certifications" class="mobile-link">Credentials</a></li>
+      <li><a href="#testimonials" class="mobile-link">Feedback</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section id="hero" class="hero section">
+      <div class="hero__bg">
+        <div class="hero__grid-lines" aria-hidden="true"></div>
+      </div>
+      <div class="container hero__inner">
+        <!-- Profile Image -->
+        <div class="hero__image-wrap reveal-fade">
+          <div class="hero__ring-outer"></div>
+          <div class="hero__ring-inner"></div>
+          
+          <div class="ng-floating-icons" aria-hidden="true">
+            
+            <div class="ng-float-icon icon-code">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#grad-code)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="grad-code" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#34d399" />
+                    <stop offset="100%" stop-color="#059669" />
+                  </linearGradient>
+                </defs>
+                <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+
+            <div class="ng-float-icon icon-terminal">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-terminal)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="grad-terminal" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#00f2fe" />
+                    <stop offset="100%" stop-color="#4facfe" />
+                  </linearGradient>
+                </defs>
+                <polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/>
+              </svg>
+            </div>
+
+            <div class="ng-float-icon icon-database">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="url(#grad-database)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="grad-database" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#fbbf24" />
+                    <stop offset="100%" stop-color="#d97706" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
+              </svg>
+            </div>
+
+            <div class="ng-float-icon icon-git">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="url(#grad-git)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="grad-git" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ff758c" />
+                    <stop offset="100%" stop-color="#ff7eb3" />
+                  </linearGradient>
+                </defs>
+                <circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 15V9a4 4 0 0 0-4-4H9"/><line x1="6" y1="9" x2="6" y2="15"/>
+              </svg>
+            </div>
+
+            <div class="ng-float-icon icon-cpu">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cpu)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="grad-cpu" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#c084fc" />
+                    <stop offset="100%" stop-color="#7c3aed" />
+                  </linearGradient>
+                </defs>
+                <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="15" x2="23" y2="15"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="15" x2="4" y2="15"/>
+              </svg>
+            </div>
+
+          </div>
+          <div class="hero__img-frame">
+            <img src="Foto.cv.png" alt="Abdul Azis — Profile Photo" class="hero__img" loading="eager" />
+            <div class="hero__img-glow"></div>
+          </div>
+          <div class="hero__badge">
+            <span class="badge__dot"></span>
+            <span>Available for Projects</span>
+          </div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal-up" style="--delay:0.1s">Hello, I'm</p>
+          <h1 class="hero__name reveal-up" style="--delay:0.2s">Abdul Azis</h1>
+          <div class="hero__tagline reveal-up" style="--delay:0.3s">
+            <span class="typing-wrapper">
+              <span id="typing-text" class="typing-text"></span>
+              <span class="typing-cursor">|</span>
+            </span>
+          </div>
+          <p class="hero__location reveal-up" style="--delay:0.4s">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Gresik, Jawa Timur
+          </p>
+          <div class="hero__cta reveal-up" style="--delay:0.5s">
+            <a href="#portfolio" class="btn btn--primary magnetic-btn">
+              <span>View Portfolio</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost magnetic-btn">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        <div class="scroll-indicator__inner">
+          <div class="scroll-indicator__dot"></div>
+        </div>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section id="about" class="about section">
+      <div id="liquid-morph" class="liquid-morph" aria-hidden="true">
+        <div class="liquid-morph__aurora"></div>
+      </div>
+      <div class="container">
+        <div class="section-label reveal-up">About Me</div>
+        <div class="about__inner">
+          <div class="about__text-col">
+            <h2 class="section-heading reveal-up">Passionate about building<br/><em>meaningful digital systems</em></h2>
+            <p class="about__bio reveal-up">
+              Mahasiswa Sistem Informasi dengan IPK <strong>3.91</strong> dan pengalaman praktis dalam manajemen proyek IT, solusi smart city, AI system, serta pengembangan platform digital berbasis Agile/Scrum. Memiliki kemampuan memimpin tim lintas fungsi serta mengelola proyek teknologi kompleks dengan pendekatan strategis dan modern.
+            </p>
+            <div class="about__contact-links reveal-up">
+              <a href="mailto:abdul.azis24@student.uisi.ac.id" class="about__contact-link">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                abdul.azis24@student.uisi.ac.id
+              </a>
+              <a href="tel:+6289537148002" class="about__contact-link">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14 19.79 19.79 0 0 1 1.61 5.18C1.6 4.1 2.36 3.19 3.44 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.09a16 16 0 0 0 6 6l.72-.72a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.28 18l-.36-.08z"/></svg>
+                +62 895-3714-80002
+              </a>
+            </div>
+          </div>
+          <div class="about__stats-col">
+            <div class="stats-grid">
+              <div class="stat-card reveal-up" style="--delay:0.1s">
+                <span class="stat-card__num counter" data-target="15">0</span><span class="stat-card__plus">+</span>
+                <p class="stat-card__label">Projects</p>
+              </div>
+              <div class="stat-card reveal-up" style="--delay:0.2s">
+                <span class="stat-card__num counter" data-target="8">0</span><span class="stat-card__plus">+</span>
+                <p class="stat-card__label">Achievements</p>
+              </div>
+              <div class="stat-card reveal-up" style="--delay:0.3s">
+                <span class="stat-card__num counter" data-target="500">0</span><span class="stat-card__plus">+</span>
+                <p class="stat-card__label">Participants Managed</p>
+              </div>
+              <div class="stat-card reveal-up" style="--delay:0.4s">
+                <span class="stat-card__num counter" data-target="3">0</span>
+                <p class="stat-card__label">Languages</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS SECTION
+    ============================================================ -->
+    <section id="skills" class="skills section">
+      <div class="energy-system-canvas" aria-hidden="true">
+        <div class="energy-drop-line"></div>
+        
+        <div class="energy-grid-matrix"></div>
+        
+        <div class="energy-scanline"></div>
+        
+        <div id="energy-particles"></div>
+      </div>
+      <div class="container">
+        <div class="section-label reveal-up">Skills & Tools</div>
+        <h2 class="section-heading reveal-up">Expertise &amp; Capabilities</h2>
+
+        <!-- Tab Buttons -->
+        <div class="skill-tabs reveal-up" role="tablist" aria-label="Skill categories">
+          <button class="skill-tab active" role="tab" aria-selected="true" data-cat="pm">Project Mgmt</button>
+          <button class="skill-tab" role="tab" aria-selected="false" data-cat="tools">Tools</button>
+          <button class="skill-tab" role="tab" aria-selected="false" data-cat="analysis">Analysis</button>
+          <button class="skill-tab" role="tab" aria-selected="false" data-cat="lang">Bahasa</button>
+        </div>
+
+        <!-- Bars Grid -->
+        <div id="bars-container" class="bars-grid" aria-live="polite"></div>
+
+        <!-- Tags -->
+        <div id="tags-container" class="tag-cloud reveal-up"></div>
+
+        <!-- Tech Marquee -->
+        <div class="marquee-wrap reveal-up" aria-label="Technology stack">
+          <div class="marquee">
+            <div class="marquee__track">
+              <span>Agile</span><span>Scrum</span><span>Figma</span><span>Jira</span><span>Power BI</span>
+              <span>SQL</span><span>Git</span><span>HTML</span><span>CSS</span><span>UX Research</span>
+              <span>Data Analytics</span><span>Trello</span><span>Mermaid.js</span><span>Notion</span>
+              <span>Agile</span><span>Scrum</span><span>Figma</span><span>Jira</span><span>Power BI</span>
+              <span>SQL</span><span>Git</span><span>HTML</span><span>CSS</span><span>UX Research</span>
+              <span>Data Analytics</span><span>Trello</span><span>Mermaid.js</span><span>Notion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TIMELINE SECTION
+    ============================================================ -->
+    <div id="dimension-portal" aria-hidden="true">
+      <div class="dimension-trail"></div>
+    </div>
+    <section id="timeline" class="timeline-section section">
+      <div class="container">
+        <div class="memory-sweep"></div>
+        <div class="section-label reveal-up">Journey</div>
+        <h2 class="section-heading reveal-up">Education &amp; Experience</h2>
+
+        <h3 class="timeline-category-title reveal-up">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Education
+        </h3>
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item timeline__item--right reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#grad-edu-1)" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-edu-2)" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                </div>
+                <svg width="0" height="0" style="position:absolute"><defs>
+                  <linearGradient id="grad-edu-1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#059669"/></linearGradient>
+                  <linearGradient id="grad-edu-2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#a7f3d0"/><stop offset="100%" stop-color="#34d399"/></linearGradient>
+                </defs></svg>
+              </div>
+              
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--edu">Degree</span>
+                <span class="timeline__year">2024 – Sekarang</span>
+              </div>
+              <h3 class="timeline__title">S1 Sistem Informasi</h3>
+              <p class="timeline__org">Universitas Internasional Semen Indonesia — Gresik</p>
+              <p class="timeline__detail"><strong>IPK: 3.91 / 4.00</strong></p>
+              <div class="timeline__tags">
+                <span>Desain Perangkat Lunak</span>
+                <span>Sistem Basis Data</span>
+                <span>Manajemen Proyek Agile</span>
+                <span>Analisis Bisnis</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--left reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="url(#grad-edu-1)" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-edu-2)" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--edu">Vocational</span>
+                <span class="timeline__year">2021 – 2024</span>
+              </div>
+              <h3 class="timeline__title">Bisnis Daring &amp; Pemasaran</h3>
+              <p class="timeline__org">SMK Negeri 3 Jepara — Jepara</p>
+              <p class="timeline__detail"><strong>Nilai Akhir: 85.5</strong> · Lulusan Terbaik / Valedictorian</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="timeline-category-title reveal-up">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          Professional Experience
+        </h3>
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item timeline__item--right reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-exp-1)" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-exp-2)" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </div>
+                <svg width="0" height="0" style="position:absolute"><defs>
+                  <linearGradient id="grad-exp-1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6ee7b7"/><stop offset="100%" stop-color="#047857"/></linearGradient>
+                  <linearGradient id="grad-exp-2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#065f46"/></linearGradient>
+                </defs></svg>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--work">Leadership</span>
+                <span class="timeline__year">2024</span>
+              </div>
+              <h3 class="timeline__title">Project Manager — Smart City Platform</h3>
+              <p class="timeline__org">Prmkab Gresik</p>
+              <p class="timeline__detail">Memimpin tim 12 orang dalam pengembangan platform smart city berbasis AI untuk monitoring infrastruktur kota.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--left reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-exp-1)" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-exp-2)" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--work">Organization</span>
+                <span class="timeline__year">2024</span>
+              </div>
+              <h3 class="timeline__title">Ketua Divisi RisTek — BEM UISI</h3>
+              <p class="timeline__org">Universitas Internasional Semen Indonesia</p>
+              <p class="timeline__detail">Mengelola infrastruktur digital organisasi dan mengkoordinasikan 30+ anggota tim riset dan teknologi.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--right reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-exp-1)" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-exp-2)" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--work">Freelance</span>
+                <span class="timeline__year">2023 – Sekarang</span>
+              </div>
+              <h3 class="timeline__title">Freelance UI/UX Designer &amp; Data Analyst</h3>
+              <p class="timeline__org">Independent</p>
+              <p class="timeline__detail">Mengerjakan 15+ proyek desain UI/UX dan analisis data untuk UMKM dan startup lokal.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--left reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-exp-1)" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-exp-2)" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--work">Event</span>
+                <span class="timeline__year">2022 – 2023</span>
+              </div>
+              <h3 class="timeline__title">Koordinator Acara Galaksi</h3>
+              <p class="timeline__org">SMK Negeri 3 Jepara</p>
+              <p class="timeline__detail">Mengelola dan mengkoordinasikan event-event besar dengan total lebih dari 500 peserta aktif.</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="timeline-category-title reveal-up">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          Awards &amp; Achievements
+        </h3>
+        <div class="timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item timeline__item--right reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-1)" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a5 5 0 0 0-5 5v3c0 2.76 2.24 5 5 5s5-2.24 5-5V7a5 5 0 0 0-5-5z"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-2)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <svg width="0" height="0" style="position:absolute"><defs>
+                  <linearGradient id="grad-awr-1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fbbf24"/><stop offset="100%" stop-color="#10b981"/></linearGradient>
+                  <linearGradient id="grad-awr-2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#fbbf24"/></linearGradient>
+                </defs></svg>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--achievement">Gold Medal</span>
+                <span class="timeline__year">2026</span>
+              </div>
+              <h3 class="timeline__title">Juara 1 PIMNAS 39</h3>
+              <p class="timeline__org">Pekan Ilmiah Mahasiswa Nasional (PKM-KC)</p>
+              <p class="timeline__detail">Meraih Gold Medal dalam pengembangan sistem analisis keamanan jaringan berbasis AI untuk deteksi anomali lalu lintas data secara real-time.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--left reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-1)" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a5 5 0 0 0-5 5v3c0 2.76 2.24 5 5 5s5-2.24 5-5V7a5 5 0 0 0-5-5z"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-2)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--achievement">Finalist</span>
+                <span class="timeline__year">2026</span>
+              </div>
+              <h3 class="timeline__title">SATRIA DATA 2026</h3>
+              <p class="timeline__org">Statistics Infographic Competition (SIC)</p>
+              <p class="timeline__detail">Finalis Nasional dengan karya infografis data interaktif analisis perilaku digital generasi muda Indonesia berbasis visual analytics &amp; data BPS.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--right reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-1)" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a5 5 0 0 0-5 5v3c0 2.76 2.24 5 5 5s5-2.24 5-5V7a5 5 0 0 0-5-5z"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-2)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--achievement">1st Place</span>
+                <span class="timeline__year">2025</span>
+              </div>
+              <h3 class="timeline__title">National UI/UX Design Competition</h3>
+              <p class="timeline__org">Universitas Indonesia</p>
+              <p class="timeline__detail">Meraih Juara 1 tingkat nasional melalui pengembangan prototype aplikasi smart-campus dengan pendekatan human-centered design.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--left reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-1)" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a5 5 0 0 0-5 5v3c0 2.76 2.24 5 5 5s5-2.24 5-5V7a5 5 0 0 0-5-5z"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-2)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--achievement">Best Innovation</span>
+                <span class="timeline__year">2025</span>
+              </div>
+              <h3 class="timeline__title">Best Innovation Award</h3>
+              <p class="timeline__org">Indonesia Cyber Security Festival (ICSF)</p>
+              <p class="timeline__detail">Penghargaan inovasi terbaik atas pengembangan sistem simulasi deteksi serangan DDoS berbasis machine learning.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--right reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-1)" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a5 5 0 0 0-5 5v3c0 2.76 2.24 5 5 5s5-2.24 5-5V7a5 5 0 0 0-5-5z"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-2)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--achievement">Silver Medal</span>
+                <span class="timeline__year">2025</span>
+              </div>
+              <h3 class="timeline__title">International Invention Competition</h3>
+              <p class="timeline__org">World Young Inventors Exhibition (WYIE)</p>
+              <p class="timeline__detail">Silver Medal melalui proyek "Smart Waste Monitoring System" berbasis IoT untuk optimalisasi pengelolaan sampah perkotaan.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--left reveal-up">
+            <div class="timeline__node" aria-hidden="true"><div class="timeline__node-dot"></div></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__card-decor" aria-hidden="true">
+                <div class="decor-icon icon-left">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-1)" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a5 5 0 0 0-5 5v3c0 2.76 2.24 5 5 5s5-2.24 5-5V7a5 5 0 0 0-5-5z"/></svg>
+                </div>
+                <div class="decor-icon icon-right">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="url(#grad-awr-2)" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+
+              <div class="timeline__card-header">
+                <span class="timeline__badge timeline__badge--achievement">Top 10</span>
+                <span class="timeline__year">2026</span>
+              </div>
+              <h3 class="timeline__title">National Business IT Case</h3>
+              <p class="timeline__org">Telkom University</p>
+              <p class="timeline__detail">Top 10 Finalis nasional dengan solusi transformasi digital UMKM berbasis dashboard analytics dan strategi digital ecosystem.</p>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PORTFOLIO SECTION
+    ============================================================ -->
+    <div id="universe-deployment" aria-hidden="true">
+      <div class="deployment-beam-y"></div>
+      <div class="deployment-beam-x"></div>
+    </div>
+
+    <section id="portfolio" class="portfolio section">
+      
+      <div class="portfolio-ambient" aria-hidden="true">
+        <div class="port-orb orb-1"></div>
+        <div class="port-orb orb-2"></div>
+      </div>
+
+      <div class="container">
+        <div class="section-label reveal-up">Portfolio</div>
+        <h2 class="section-heading reveal-up">Selected Work</h2>
+        <div class="portfolio-grid">
+
+          <!-- Real Projects -->
+          <article class="project-card reveal-up magnetic-btn" style="--delay:0.05s">
+            <a href="https://github.com/abdulazis703/dashboard-power-BI-HR-analyticts-dashboard" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="View Adidas Sales Dashboard project">
+              <div class="project-card__img-wrap">
+                <img src="adidassales.jpeg" alt="Adidas Sales Dashboard" class="project-card__img lazy-img" loading="lazy" />
+                <div class="project-card__overlay">
+                  <span class="project-card__view">
+                    View Project
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags"><span>Power BI</span><span>Data Viz</span></div>
+                <h3 class="project-card__title">Adidas Sales Dashboard</h3>
+                <p class="project-card__desc">Dashboard interaktif visualisasi performa penjualan Adidas dengan analitik mendalam menggunakan Power BI.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card reveal-up magnetic-btn" style="--delay:0.1s">
+            <a href="https://github.com/abdulazis703/dashboard-power-BI-Adidas-sales-dashboard" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="View HR Analytics Dashboard project">
+              <div class="project-card__img-wrap">
+                <img src="hranalytics.jpeg" alt="HR Analytics Dashboard" class="project-card__img lazy-img" loading="lazy" />
+                <div class="project-card__overlay">
+                  <span class="project-card__view">View Project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags"><span>Power BI</span><span>HR Analytics</span></div>
+                <h3 class="project-card__title">HR Analytics Dashboard</h3>
+                <p class="project-card__desc">Analisis komprehensif data SDM untuk insight workforce planning dan employee performance tracking.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card reveal-up magnetic-btn" style="--delay:0.15s">
+            <a href="https://github.com/abdulazis703/dashboard-power-BI-sales-supermarket" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="View Supermarket Sales Dashboard project">
+              <div class="project-card__img-wrap">
+                <img src="salessupermarket.jpeg" alt="Supermarket Sales Dashboard" class="project-card__img lazy-img" loading="lazy" />
+                <div class="project-card__overlay">
+                  <span class="project-card__view">View Project <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></span>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags"><span>Power BI</span><span>Retail</span></div>
+                <h3 class="project-card__title">Supermarket Sales Dashboard</h3>
+                <p class="project-card__desc">Dashboard penjualan supermarket dengan breakdown kategori produk, tren penjualan, dan customer segmentation.</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Dummy Projects -->
+          <article class="project-card reveal-up magnetic-btn" style="--delay:0.2s">
+            <a href="https://github.com/abdulazis703/AI-smart-city-platform" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="View AI Smart City Platform project">
+              <div class="project-card__img-wrap">
+                <img src="smartcity.jpeg" alt="AI Smart City Platform" class="project-card__img lazy-img" loading="lazy" />
+                <div class="project-card__overlay">
+                  <span class="project-card__view">
+                    View Project
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags"><span>AI System</span><span>Smart City</span><span>IoT Analytics</span></div>
+                <h3 class="project-card__title">AI Smart City Platform</h3>
+                <p class="project-card__desc">Platform monitoring infrastruktur kota berbasis AI dengan real-time analytics dan predictive maintenance.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card reveal-up magnetic-btn" style="--delay:0.25s">
+            <a href="https://github.com/abdulazis703/blockchain-microfinance-app" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="View Blockchain Microfinance App project">
+              <div class="project-card__img-wrap">
+                <img src="blockchain.jpeg" alt="Blockchain Microfinance App" class="project-card__img lazy-img" loading="lazy" />
+                <div class="project-card__overlay">
+                  <span class="project-card__view">
+                    View Project
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags"><span>Blockchain</span><span>DeFi</span><span>Fintech</span></div>
+                <h3 class="project-card__title">Blockchain Microfinance App</h3>
+                <p class="project-card__desc">Aplikasi keuangan mikro terdesentralisasi untuk UMKM dengan transparansi transaksi berbasis blockchain.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card reveal-up magnetic-btn" style="--delay:0.3s">
+            <a href="https://github.com/abdulazis703/supply-chain-AI-system" target="_blank" rel="noopener noreferrer" class="project-card__link" aria-label="View Supply Chain AI System project">
+              <div class="project-card__img-wrap">
+                <img src="supplychain.jpeg" alt="Supply Chain AI System" class="project-card__img lazy-img" loading="lazy" />
+                <div class="project-card__overlay">
+                  <span class="project-card__view">
+                    View Project
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                  </span>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags"><span>Machine Learning</span><span>Supply Chain</span></div>
+                <h3 class="project-card__title">Supply Chain AI System</h3>
+                <p class="project-card__desc">Sistem manajemen rantai pasok cerdas dengan prediksi demand, optimasi inventori, dan deteksi anomali otomatis.</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section> <section id="certifications" class="certifications section">
+      
+      <svg width="0" height="0" style="position:absolute; width:0; height:0;">
+        <defs>
+          <linearGradient id="grad-cert" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#34d399" />
+            <stop offset="100%" stop-color="#059669" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="cert-ambient" aria-hidden="true">
+        <div class="cert-blob cert-blob--1"></div>
+        <div class="cert-blob cert-blob--2"></div>
+      </div>
+
+      <div class="container cert-header-container">
+        <div class="section-label reveal-up">Professional Credentials</div>
+        <h2 class="section-heading reveal-up">Certifications &amp;<br/><em>Continuous Growth</em></h2>
+      </div>
+
+      <div class="cert-marquee-wrap reveal-fade" style="--delay: 0.1s">
+        <div class="cert-marquee">
+          <div class="cert-track" id="cert-track">
+            
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                  </div>
+                  <span class="cert-card__year">2025</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Google Data Analytics Professional</h3>
+                  <p class="cert-card__issuer">Google</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                  </div>
+                  <span class="cert-card__year">2024</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">IBM Project Management Fundamentals</h3>
+                  <p class="cert-card__issuer">IBM</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  </div>
+                  <span class="cert-card__year">2025</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Meta Front-End Development</h3>
+                  <p class="cert-card__issuer">Meta</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><path d="M17.5 19C19.9853 19 22 16.9853 22 14.5C22 12.1382 20.1837 10.2033 17.8688 10.024C17.3877 6.64731 14.4377 4 11 4C7.13401 4 4 7.13401 4 11C4 11.238 4.01183 11.4731 4.03478 11.7047C2.29851 12.3364 1 14.0204 1 16C1 18.2091 2.79086 20 5 20H17.5Z"/></svg>
+                  </div>
+                  <span class="cert-card__year">2024</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">AWS Cloud Practitioner Essentials</h3>
+                  <p class="cert-card__issuer">Amazon Web Services</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                  </div>
+                  <span class="cert-card__year">2025</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Microsoft Power BI Data Analyst</h3>
+                  <p class="cert-card__issuer">Microsoft</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  </div>
+                  <span class="cert-card__year">2024</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Scrum Foundation Professional</h3>
+                  <p class="cert-card__issuer">CertiProf</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                  </div>
+                  <span class="cert-card__year">2025</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">UI/UX Design Professional</h3>
+                  <p class="cert-card__issuer">Coursera</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                  </div>
+                  <span class="cert-card__year">2023</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Cisco Networking Essentials</h3>
+                  <p class="cert-card__issuer">Cisco</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                  </div>
+                  <span class="cert-card__year">2024</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Oracle SQL Database Foundations</h3>
+                  <p class="cert-card__issuer">Oracle</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                  </div>
+                  <span class="cert-card__year">2025</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Machine Learning Fundamentals</h3>
+                  <p class="cert-card__issuer">DeepLearning.AI</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><rect x="16" y="18" width="8" height="4" rx="1" ry="1"/><rect x="0" y="18" width="8" height="4" rx="1" ry="1"/><line x1="12" y1="6" x2="12" y2="12"/><line x1="12" y1="12" x2="20" y2="18"/><line x1="12" y1="12" x2="4" y2="18"/></svg>
+                  </div>
+                  <span class="cert-card__year">2024</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Blockchain Technology Certification</h3>
+                  <p class="cert-card__issuer">ConsenSys Academy</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-card__glow" aria-hidden="true"></div>
+              <div class="cert-card__inner">
+                <div class="cert-card__header">
+                  <div class="cert-card__icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="url(#grad-cert)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </div>
+                  <span class="cert-card__year">2025</span>
+                </div>
+                <div class="cert-card__content">
+                  <h3 class="cert-card__title">Agile Project Leadership</h3>
+                  <p class="cert-card__issuer">PMI Institute</p>
+                </div>
+                <div class="cert-card__badge">Verified Credential</div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section> <section id="testimonials" class="testimonials section">
+      
+      <div class="testi-ambient" aria-hidden="true">
+        <div class="testi-blur-orb testi-blur-orb--primary"></div>
+        <div class="testi-blur-orb testi-blur-orb--secondary"></div>
+      </div>
+
+      <div class="container testi-header-wrap">
+        <span class="section-label reveal-up">Trusted Feedback</span>
+        <h2 class="section-heading reveal-up">What People Say<br/><em>About Our Journey</em></h2>
+      </div>
+
+      <div class="testi-marquee-wrap reveal-fade" style="--delay: 0.15s">
+        <div class="testi-marquee">
+          <div class="testi-track" id="testi-track">
+            
+            <article class="testi-card glass-card">
+              <div class="testi-card__glow" aria-hidden="true"></div>
+              <div class="testi-card__inner">
+                <div class="testi-card__decor-quote">“</div>
+                <div class="testi-card__header">
+                  <div class="testi-card__profile">
+                    <div class="testi-card__avatar">RP</div>
+                    <div class="testi-card__meta">
+                      <h3 class="testi-card__name">Rizky Pratama</h3>
+                      <p class="testi-card__role">Startup Founder</p>
+                    </div>
+                  </div>
+                  <div class="testi-card__badge-wrap">
+                    <span class="testi-card__badge">Web Development</span>
+                  </div>
+                </div>
+                
+                <div class="testi-card__body">
+                  <p class="testi-card__text">“Abdul delivered the project with excellent structure and communication. The UI quality and workflow management exceeded expectations.”</p>
+                </div>
+                
+                <div class="testi-card__footer">
+                  <div class="testi-card__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <div class="testi-card__verified">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Verified Reviewer</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testi-card glass-card">
+              <div class="testi-card__glow" aria-hidden="true"></div>
+              <div class="testi-card__inner">
+                <div class="testi-card__decor-quote">“</div>
+                <div class="testi-card__header">
+                  <div class="testi-card__profile">
+                    <div class="testi-card__avatar">DA</div>
+                    <div class="testi-card__meta">
+                      <h3 class="testi-card__name">Dinda Ayu</h3>
+                      <p class="testi-card__role">UI/UX Designer</p>
+                    </div>
+                  </div>
+                  <div class="testi-card__badge-wrap">
+                    <span class="testi-card__badge">UI/UX Collaboration</span>
+                  </div>
+                </div>
+                
+                <div class="testi-card__body">
+                  <p class="testi-card__text">“Very detail-oriented and highly professional. The interaction design and presentation quality felt premium and modern.”</p>
+                </div>
+                
+                <div class="testi-card__footer">
+                  <div class="testi-card__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <div class="testi-card__verified">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Verified Reviewer</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testi-card glass-card">
+              <div class="testi-card__glow" aria-hidden="true"></div>
+              <div class="testi-card__inner">
+                <div class="testi-card__decor-quote">“</div>
+                <div class="testi-card__header">
+                  <div class="testi-card__profile">
+                    <div class="testi-card__avatar">AF</div>
+                    <div class="testi-card__meta">
+                      <h3 class="testi-card__name">Ahmad Fikri</h3>
+                      <p class="testi-card__role">IT Division Coordinator</p>
+                    </div>
+                  </div>
+                  <div class="testi-card__badge-wrap">
+                    <span class="testi-card__badge">Agile Project Mgmt</span>
+                  </div>
+                </div>
+                
+                <div class="testi-card__body">
+                  <p class="testi-card__text">“Project execution was smooth from planning to deployment. Strong leadership and very adaptive in Agile workflow.”</p>
+                </div>
+                
+                <div class="testi-card__footer">
+                  <div class="testi-card__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <div class="testi-card__verified">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Verified Reviewer</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testi-card glass-card">
+              <div class="testi-card__glow" aria-hidden="true"></div>
+              <div class="testi-card__inner">
+                <div class="testi-card__decor-quote">“</div>
+                <div class="testi-card__header">
+                  <div class="testi-card__profile">
+                    <div class="testi-card__avatar">NP</div>
+                    <div class="testi-card__meta">
+                      <h3 class="testi-card__name">Nabila Putri</h3>
+                      <p class="testi-card__role">Business Analyst</p>
+                    </div>
+                  </div>
+                  <div class="testi-card__badge-wrap">
+                    <span class="testi-card__badge">Data Analytics</span>
+                  </div>
+                </div>
+                
+                <div class="testi-card__body">
+                  <p class="testi-card__text">“The dashboard system helped our team visualize data much better. Clean design and excellent usability.”</p>
+                </div>
+                
+                <div class="testi-card__footer">
+                  <div class="testi-card__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <div class="testi-card__verified">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Verified Reviewer</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testi-card glass-card">
+              <div class="testi-card__glow" aria-hidden="true"></div>
+              <div class="testi-card__inner">
+                <div class="testi-card__decor-quote">“</div>
+                <div class="testi-card__header">
+                  <div class="testi-card__profile">
+                    <div class="testi-card__avatar">FA</div>
+                    <div class="testi-card__meta">
+                      <h3 class="testi-card__name">Farhan Akbar</h3>
+                      <p class="testi-card__role">Digital Product Manager</p>
+                    </div>
+                  </div>
+                  <div class="testi-card__badge-wrap">
+                    <span class="testi-card__badge">Product Strategy</span>
+                  </div>
+                </div>
+                
+                <div class="testi-card__body">
+                  <p class="testi-card__text">“One of the most organized collaborators I’ve worked with. Communication and execution quality were outstanding.”</p>
+                </div>
+                
+                <div class="testi-card__footer">
+                  <div class="testi-card__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <div class="testi-card__verified">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Verified Reviewer</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testi-card glass-card">
+              <div class="testi-card__glow" aria-hidden="true"></div>
+              <div class="testi-card__inner">
+                <div class="testi-card__decor-quote">“</div>
+                <div class="testi-card__header">
+                  <div class="testi-card__profile">
+                    <div class="testi-card__avatar">KA</div>
+                    <div class="testi-card__meta">
+                      <h3 class="testi-card__name">Kevin Adrian</h3>
+                      <p class="testi-card__role">Software Engineer</p>
+                    </div>
+                  </div>
+                  <div class="testi-card__badge-wrap">
+                    <span class="testi-card__badge">System Development</span>
+                  </div>
+                </div>
+                
+                <div class="testi-card__body">
+                  <p class="testi-card__text">“Great balance between technical understanding and creative execution. The final result looked incredibly polished.”</p>
+                </div>
+                
+                <div class="testi-card__footer">
+                  <div class="testi-card__rating">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <div class="testi-card__verified">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Verified Reviewer</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT SECTION
+    ============================================================ -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-label reveal-up">Contact</div>
+        <h2 class="section-heading reveal-up">Let's Work Together</h2>
+        <div class="contact__inner">
+          <!-- Info Column -->
+          <div class="contact__info reveal-up">
+            <p class="contact__tagline">Saya terbuka untuk project freelance, kolaborasi, maupun peluang karir di bidang IT dan manajemen proyek.</p>
+            <div class="contact__details">
+              <a href="mailto:abdul.azis24@student.uisi.ac.id" class="contact__detail-link">
+                <div class="contact__detail-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <span>abdul.azis24@student.uisi.ac.id</span>
+              </a>
+              <a href="tel:+6289537148002" class="contact__detail-link">
+                <div class="contact__detail-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14 19.79 19.79 0 0 1 1.61 5.18C1.6 4.1 2.36 3.19 3.44 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.09a16 16 0 0 0 6 6l.72-.72a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.28 18l-.36-.08z"/></svg>
+                </div>
+                <span>+62 895-3714-80002</span>
+              </a>
+            </div>
+            <!-- Social Links -->
+            <div class="social-links">
+              <a href="https://github.com/abdulazis703" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </a>
+              <a href="https://www.instagram.com/aziiz.gram/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/abdul-azis-886937304/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Form Column -->
+          <div class="contact__form-wrap reveal-up glass-card">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <input type="text" id="name" name="name" class="form-input" placeholder=" " autocomplete="name" required />
+                <label for="name" class="form-label">Your Name</label>
+                <div class="form-line"></div>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" name="email" class="form-input" placeholder=" " autocomplete="email" required />
+                <label for="email" class="form-label">Email Address</label>
+                <div class="form-line"></div>
+              </div>
+              <div class="form-group">
+                <input type="text" id="subject" name="subject" class="form-input" placeholder=" " required />
+                <label for="subject" class="form-label">Subject</label>
+                <div class="form-line"></div>
+              </div>
+              <div class="form-group">
+                <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " rows="4" required></textarea>
+                <label for="message" class="form-label">Message</label>
+                <div class="form-line"></div>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full magnetic-btn">
+                <span>Send Message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer__top" aria-hidden="true">
+      <div class="footer__glow-line"></div>
+    </div>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">AA</span>
+        <p>Abdul Azis — Sistem Informasi</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#certifications">Credentials</a>
+        <a href="#testimonials">Feedback</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://github.com/abdulazis703" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.instagram.com/aziiz.gram/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/abdul-azis-886937304/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> Abdul Azis. Crafted with precision &amp; passion.</p>
+    </div>
+  </footer>
+
+  <!-- Ripple overlay for fullscreen transitions -->
+  <div id="page-transition" class="page-transition" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
